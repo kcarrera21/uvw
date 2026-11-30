@@ -69,7 +69,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Downtown Las Vegas weddings: Fremont Street, Circa and Container Park. Published 2026-11-27
 - [x] Winery and farm weddings near Las Vegas: Sanders Family Winery and GreenGale Farms. Published 2026-11-28 (Sanders is closed; post covers farms and ranches)
 - [x] Death Valley weddings from Las Vegas: The Oasis and park rules. Published 2026-11-29
-- [ ] Wax-figure and pop-culture weddings: Madame Tussauds and other quirky picks
+- [x] Wax-figure and pop-culture weddings: Madame Tussauds and other quirky picks. Published 2026-11-30
 - [ ] Grand Canyon West Skywalk weddings: the drive, the fees and the views
 
 ## More topics (added 2026-11-20)
