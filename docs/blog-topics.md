@@ -70,7 +70,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Winery and farm weddings near Las Vegas: Sanders Family Winery and GreenGale Farms. Published 2026-11-28 (Sanders is closed; post covers farms and ranches)
 - [x] Death Valley weddings from Las Vegas: The Oasis and park rules. Published 2026-11-29
 - [x] Wax-figure and pop-culture weddings: Madame Tussauds and other quirky picks. Published 2026-11-30
-- [ ] Grand Canyon West Skywalk weddings: the drive, the fees and the views
+- [x] Grand Canyon West Skywalk weddings: the drive, the fees and the views. Published 2026-12-01
 
 ## More topics (added 2026-11-20)
 - [x] CES week in January 2027: booking a Las Vegas wedding around the convention crowds. Published 2026-11-21
