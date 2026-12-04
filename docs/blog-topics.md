@@ -76,7 +76,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] CES week in January 2027: booking a Las Vegas wedding around the convention crowds. Published 2026-11-21
 - [x] Lunar New Year 2027 wedding ideas in Las Vegas. Published 2026-12-02
 - [x] Livestreaming your Las Vegas wedding: which chapels offer it and what to ask. Published 2026-12-03
-- [ ] Sunset ceremony timing in Las Vegas: golden hour by month
+- [x] Sunset ceremony timing in Las Vegas: golden hour by month. Published 2026-12-04
 - [ ] Weekday vs. Saturday weddings in Las Vegas: what changes besides the price
 - [ ] Rooftop and skyline-view weddings in Las Vegas
 - [ ] Restaurant private dining rooms for a small Las Vegas wedding reception
