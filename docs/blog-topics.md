@@ -78,7 +78,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Livestreaming your Las Vegas wedding: which chapels offer it and what to ask. Published 2026-12-03
 - [x] Sunset ceremony timing in Las Vegas: golden hour by month. Published 2026-12-04
 - [x] Weekday vs. Saturday weddings in Las Vegas: what changes besides the price. Published 2026-12-05
-- [ ] Rooftop and skyline-view weddings in Las Vegas
+- [x] Rooftop and skyline-view weddings in Las Vegas. Published 2026-12-06
 - [ ] Restaurant private dining rooms for a small Las Vegas wedding reception
 - [ ] Art museum weddings: Rita Deanin Abbey and the Burlesque Hall of Fame
 - [ ] Retro and 1950s-themed weddings in Las Vegas
