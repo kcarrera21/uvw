@@ -79,7 +79,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Sunset ceremony timing in Las Vegas: golden hour by month. Published 2026-12-04
 - [x] Weekday vs. Saturday weddings in Las Vegas: what changes besides the price. Published 2026-12-05
 - [x] Rooftop and skyline-view weddings in Las Vegas. Published 2026-12-06
-- [ ] Restaurant private dining rooms for a small Las Vegas wedding reception
+- [x] Restaurant private dining rooms for a small Las Vegas wedding reception. Published 2026-12-07
 - [ ] Art museum weddings: Rita Deanin Abbey and the Burlesque Hall of Fame
 - [ ] Retro and 1950s-themed weddings in Las Vegas
 - [ ] Hiring an elopement photographer in Las Vegas: what to ask before you book
