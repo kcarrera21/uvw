@@ -80,7 +80,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Weekday vs. Saturday weddings in Las Vegas: what changes besides the price. Published 2026-12-05
 - [x] Rooftop and skyline-view weddings in Las Vegas. Published 2026-12-06
 - [x] Restaurant private dining rooms for a small Las Vegas wedding reception. Published 2026-12-07
-- [ ] Art museum weddings: Rita Deanin Abbey and the Burlesque Hall of Fame
+- [x] Art museum weddings: Rita Deanin Abbey and the Burlesque Hall of Fame. Published 2026-12-08 (also covers the Barrick)
 - [ ] Retro and 1950s-themed weddings in Las Vegas
 - [ ] Hiring an elopement photographer in Las Vegas: what to ask before you book
 
