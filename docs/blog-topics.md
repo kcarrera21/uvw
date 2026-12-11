@@ -85,8 +85,8 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Hiring an elopement photographer in Las Vegas: what to ask before you book. Published 2026-12-10
 
 ## More topics (added 2026-11-27)
-- [ ] Rehearsal dinner spots near the downtown chapels
-- [ ] Golf course weddings around Las Vegas: what the clubhouses publish
+- [x] Rehearsal dinner spots near the downtown chapels. Covered by the restaurant private dining post (skipped 2026-12-11)
+- [x] Golf course weddings around Las Vegas: what the clubhouses publish. Published 2026-12-11
 - [ ] Speakeasy and hidden-bar weddings in Las Vegas
 - [ ] Wedding-day hair and makeup in Las Vegas: in-chapel add-ons vs. hiring your own
 - [ ] Getting married at a Las Vegas wedding chapel in Spanish or another language
@@ -95,3 +95,16 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [ ] Desert stargazing weddings near Las Vegas: dark-sky spots and permit rules
 - [ ] Group-friendly Las Vegas chapels for 50 or more guests
 - [ ] Day-after wedding brunch spots for a group in Las Vegas
+
+## More topics (added 2026-12-11)
+- [ ] Train and railroad weddings near Las Vegas: the Nevada Southern Railway charter
+- [ ] Ice bar and frozen-themed weddings in Las Vegas
+- [ ] Park and rose garden weddings: Lorenzi Park, Floyd Lamb and other city parks
+- [ ] Theater and stage weddings in Las Vegas: Smith Center, Beverly Theater and more
+- [ ] Ranch weddings near Las Vegas: Sandy Valley and other wide-open options
+- [ ] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops
+- [ ] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow
+- [ ] Single-event venues in Las Vegas: when you get the whole place to yourselves
+- [ ] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver
+- [ ] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony
+
