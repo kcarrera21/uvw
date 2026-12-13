@@ -89,7 +89,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Golf course weddings around Las Vegas: what the clubhouses publish. Published 2026-12-11
 - [x] Speakeasy and hidden-bar weddings in Las Vegas. Covered by the speakeasy wedding guide (skipped 2026-12-12)
 - [x] Wedding-day hair and makeup in Las Vegas: in-chapel add-ons vs. hiring your own. Published 2026-12-12
-- [ ] Getting married at a Las Vegas wedding chapel in Spanish or another language
+- [x] Getting married at a Las Vegas wedding chapel in Spanish or another language. Published 2026-12-13
 - [ ] Planning a Las Vegas wedding around a residency show or concert night
 - [ ] Locals-casino weddings: Red Rock, Green Valley Ranch and other off-Strip resorts
 - [ ] Desert stargazing weddings near Las Vegas: dark-sky spots and permit rules
