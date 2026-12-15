@@ -91,7 +91,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Wedding-day hair and makeup in Las Vegas: in-chapel add-ons vs. hiring your own. Published 2026-12-12
 - [x] Getting married at a Las Vegas wedding chapel in Spanish or another language. Published 2026-12-13
 - [x] Planning a Las Vegas wedding around a residency show or concert night. Published 2026-12-14
-- [ ] Locals-casino weddings: Red Rock, Green Valley Ranch and other off-Strip resorts
+- [x] Locals-casino weddings: Red Rock, Green Valley Ranch and other off-Strip resorts. Published 2026-12-15
 - [ ] Desert stargazing weddings near Las Vegas: dark-sky spots and permit rules
 - [ ] Group-friendly Las Vegas chapels for 50 or more guests
 - [ ] Day-after wedding brunch spots for a group in Las Vegas
