@@ -93,7 +93,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Planning a Las Vegas wedding around a residency show or concert night. Published 2026-12-14
 - [x] Locals-casino weddings: Red Rock, Green Valley Ranch and other off-Strip resorts. Published 2026-12-15
 - [x] Desert stargazing weddings near Las Vegas: dark-sky spots and permit rules. Published 2026-12-16
-- [ ] Group-friendly Las Vegas chapels for 50 or more guests
+- [x] Group-friendly Las Vegas chapels for 50 or more guests. Published 2026-12-17
 - [ ] Day-after wedding brunch spots for a group in Las Vegas
 
 ## More topics (added 2026-12-11)
