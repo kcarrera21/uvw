@@ -97,7 +97,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Day-after wedding brunch spots for a group in Las Vegas. Published 2026-12-18
 
 ## More topics (added 2026-12-11)
-- [ ] Train and railroad weddings near Las Vegas: the Nevada Southern Railway charter
+- [x] Train and railroad weddings near Las Vegas: the Nevada Southern Railway charter. Published 2026-12-19
 - [ ] Ice bar and frozen-themed weddings in Las Vegas
 - [ ] Park and rose garden weddings: Lorenzi Park, Floyd Lamb and other city parks
 - [ ] Theater and stage weddings in Las Vegas: Smith Center, Beverly Theater and more
@@ -108,3 +108,15 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [ ] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver
 - [ ] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony
 
+
+## More topics (added 2026-12-19)
+- [ ] Super Bowl weekend 2027: what a Las Vegas wedding looks like around the big game
+- [ ] Presidents' Day weekend 2027 weddings in Las Vegas (Mon. Feb. 15)
+- [ ] Earth Day and eco-minded weddings in Las Vegas (4/22/27 is a Thursday)
+- [ ] Writing your own vows for a short Las Vegas chapel ceremony: how much time you really get
+- [ ] Wedding flowers in Las Vegas: chapel bouquets vs. ordering your own
+- [ ] Getting a wedding dress to Las Vegas: flying with it, steaming it and renting one there
+- [ ] Wedding transportation in Las Vegas: limos, vintage cars and party buses
+- [ ] Surprise weddings and proposals in Las Vegas: how to go from yes to married in one trip
+- [ ] Second weddings and later-in-life weddings in Las Vegas: low-key venues that fit
+- [ ] Live music for a small Las Vegas wedding: strings, soloists and what chapels let you bring
