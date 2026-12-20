@@ -110,8 +110,8 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 
 
 ## More topics (added 2026-12-19)
-- [ ] Super Bowl weekend 2027: what a Las Vegas wedding looks like around the big game
-- [ ] Presidents' Day weekend 2027 weddings in Las Vegas (Mon. Feb. 15)
+- [x] Super Bowl weekend 2027: what a Las Vegas wedding looks like around the big game. Published 2026-12-20
+- [x] Presidents' Day weekend 2027 weddings in Las Vegas (Mon. Feb. 15). Covered by the Valentine's Day 2027 and Super Bowl weekend 2027 posts (skipped 2026-12-20)
 - [ ] Earth Day and eco-minded weddings in Las Vegas (4/22/27 is a Thursday)
 - [ ] Writing your own vows for a short Las Vegas chapel ceremony: how much time you really get
 - [ ] Wedding flowers in Las Vegas: chapel bouquets vs. ordering your own
