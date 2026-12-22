@@ -99,7 +99,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 ## More topics (added 2026-12-11)
 - [x] Train and railroad weddings near Las Vegas: the Nevada Southern Railway charter. Published 2026-12-19
 - [x] Ice bar and frozen-themed weddings in Las Vegas. Published 2026-12-21
-- [ ] Park and rose garden weddings: Lorenzi Park, Floyd Lamb and other city parks
+- [x] Park and rose garden weddings: Lorenzi Park, Floyd Lamb and other city parks. Published 2026-12-22 (also covers Sunset Park)
 - [ ] Theater and stage weddings in Las Vegas: Smith Center, Beverly Theater and more
 - [ ] Ranch weddings near Las Vegas: Sandy Valley and other wide-open options
 - [ ] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops
