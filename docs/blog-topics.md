@@ -101,8 +101,8 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Ice bar and frozen-themed weddings in Las Vegas. Published 2026-12-21
 - [x] Park and rose garden weddings: Lorenzi Park, Floyd Lamb and other city parks. Published 2026-12-22 (also covers Sunset Park)
 - [x] Theater and stage weddings in Las Vegas: Smith Center, Beverly Theater and more. Published 2026-12-23 (also covers West Las Vegas Theatre)
-- [ ] Ranch weddings near Las Vegas: Sandy Valley and other wide-open options
-- [ ] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops
+- [x] Ranch weddings near Las Vegas: Sandy Valley and other wide-open options. Covered by the farm and ranch post (skipped 2026-12-24)
+- [x] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops. Published 2026-12-24
 - [ ] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow
 - [ ] Single-event venues in Las Vegas: when you get the whole place to yourselves
 - [ ] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver
