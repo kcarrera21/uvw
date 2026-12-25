@@ -103,8 +103,8 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Theater and stage weddings in Las Vegas: Smith Center, Beverly Theater and more. Published 2026-12-23 (also covers West Las Vegas Theatre)
 - [x] Ranch weddings near Las Vegas: Sandy Valley and other wide-open options. Covered by the farm and ranch post (skipped 2026-12-24)
 - [x] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops. Published 2026-12-24
-- [ ] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow
-- [ ] Single-event venues in Las Vegas: when you get the whole place to yourselves
+- [x] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow. Covered by the Allegiant Stadium, T-Mobile Arena and Sphere post (skipped 2026-12-25)
+- [x] Single-event venues in Las Vegas: when you get the whole place to yourselves. Published 2026-12-25
 - [ ] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver
 - [ ] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony
 
