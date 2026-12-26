@@ -105,7 +105,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Old-West saloon weddings: Pioneer Saloon in Goodsprings and nearby ghost-town stops. Published 2026-12-24
 - [x] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow. Covered by the Allegiant Stadium, T-Mobile Arena and Sphere post (skipped 2026-12-25)
 - [x] Single-event venues in Las Vegas: when you get the whole place to yourselves. Published 2026-12-25
-- [ ] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver
+- [x] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver. Published 2026-12-26
 - [ ] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony
 
 
@@ -120,3 +120,15 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [ ] Surprise weddings and proposals in Las Vegas: how to go from yes to married in one trip
 - [ ] Second weddings and later-in-life weddings in Las Vegas: low-key venues that fit
 - [ ] Live music for a small Las Vegas wedding: strings, soloists and what chapels let you bring
+
+## More topics (added 2026-12-26)
+- [ ] Wedding rings in Las Vegas: buying, resizing and engraving on a short trip
+- [ ] Bachelor and bachelorette weekend plus wedding in one Las Vegas trip: how to schedule it
+- [ ] Wedding officiants in Las Vegas: chapel ministers vs. hiring your own
+- [ ] April 2027 weddings in Las Vegas: weather, events and booking windows
+- [ ] Cultural and religious ceremonies in Las Vegas: which venues welcome them
+- [ ] Wedding favors and welcome bags for Las Vegas guests: what's allowed in hotels
+- [ ] Planning a Las Vegas wedding for a military couple: leave, documents and discounts
+- [ ] Desert wedding attire: shoes, dresses and suits that survive sand and wind
+- [ ] Wedding videographers in Las Vegas: chapel video add-ons vs. hiring your own
+- [ ] Late-night weddings in Las Vegas: which chapels marry couples after 9 p.m.
