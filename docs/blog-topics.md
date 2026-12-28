@@ -106,7 +106,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Sports fan weddings in Las Vegas: ballparks, arenas and what they actually allow. Covered by the Allegiant Stadium, T-Mobile Arena and Sphere post (skipped 2026-12-25)
 - [x] Single-event venues in Las Vegas: when you get the whole place to yourselves. Published 2026-12-25
 - [x] Wedding cakes for small Las Vegas weddings: what chapels include and what bakeries deliver. Published 2026-12-26
-- [ ] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony
+- [x] Chapel-hopping: comparing Strip chapels vs. downtown chapels for a quick ceremony. Published 2026-12-28
 
 
 ## More topics (added 2026-12-19)
