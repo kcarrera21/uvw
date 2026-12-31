@@ -114,7 +114,7 @@ Tick a topic with its publish date when used. Timely topics first; see `blog-pla
 - [x] Presidents' Day weekend 2027 weddings in Las Vegas (Mon. Feb. 15). Covered by the Valentine's Day 2027 and Super Bowl weekend 2027 posts (skipped 2026-12-20)
 - [x] Earth Day and eco-minded weddings in Las Vegas (4/22/27 is a Thursday). Published 2026-12-29
 - [x] Writing your own vows for a short Las Vegas chapel ceremony: how much time you really get. Published 2026-12-30
-- [ ] Wedding flowers in Las Vegas: chapel bouquets vs. ordering your own
+- [x] Wedding flowers in Las Vegas: chapel bouquets vs. ordering your own. Published 2026-12-31
 - [ ] Getting a wedding dress to Las Vegas: flying with it, steaming it and renting one there
 - [ ] Wedding transportation in Las Vegas: limos, vintage cars and party buses
 - [ ] Surprise weddings and proposals in Las Vegas: how to go from yes to married in one trip
